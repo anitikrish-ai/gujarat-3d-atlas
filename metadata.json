@@ -1,0 +1,6 @@
+{
+  "name": "Gujarat 3D Atlas",
+  "description": "Explore Gujarat in photorealistic 3D with aerial flyovers, place discovery, and 3D routes powered by Google Maps Platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
